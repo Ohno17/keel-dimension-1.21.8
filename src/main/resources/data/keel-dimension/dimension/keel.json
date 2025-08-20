@@ -1,0 +1,11 @@
+{
+    "type": "keel-dimension:keel",
+    "generator": {
+        "type": "minecraft:noise",
+        "settings": "keel-dimension:keel",
+        "biome_source": {
+            "type": "minecraft:fixed",
+            "biome": "keel-dimension:keel_plains"
+        }
+    }
+}
